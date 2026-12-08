@@ -12,7 +12,7 @@ This project analyses water-quality measurements and uses machine learning model
 - Random Forest
 
 ## Evaluation
-Models are evaluated using accuracy, precision and recall.
+Models are evaluated using accuracy, precision.
 
 ## Run
 Install the required packages:
